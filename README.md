@@ -1029,3 +1029,12 @@ and anti-analysis techniques.
 	- Interpret your model and communicate what it implies.
 - [Syllabus](https://andrewpbray.github.io/reg/syllabus.html)
 - [Lecture Notes](https://andrewpbray.github.io/reg/index.html)
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses), criado e mantido pelos autores originais. Todo o crédito é deles.  
+O original não declara licença; todos os direitos são dos autores originais.
+
+**Fonte original:** https://github.com/prakhar1989/awesome-courses
